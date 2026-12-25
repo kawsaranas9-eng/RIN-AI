@@ -13,7 +13,8 @@
     "release:publish": "node scripts/publish-release.mjs",
     "release:rollback": "node scripts/publish-release.mjs --rollback",
     "desktop:icons": "node scripts/build-win-ico.mjs",
-    "desktop:build": "node scripts/build-win-ico.mjs && npm --prefix electron run build:win"
+    "desktop:config": "node scripts/write-desktop-config.mjs",
+    "desktop:build": "node scripts/write-desktop-config.mjs && node scripts/build-win-ico.mjs && npm --prefix electron run build:win"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",

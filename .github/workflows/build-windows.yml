@@ -2,6 +2,11 @@ name: Build Windows Installer (RIN-AI-Setup.exe)
 
 on:
   workflow_dispatch:
+    inputs:
+      rin_server_url:
+        description: "Published public HTTPS URL for RIN AI (leave blank to prompt inside app)"
+        required: false
+        type: string
   push:
     tags:
       - "v*"
@@ -20,6 +25,18 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+
+      - name: Configure and verify RIN server URL (non-secret)
+        shell: pwsh
+        env:
+          RIN_SERVER_URL: ${{ github.event.inputs.rin_server_url || vars.RIN_SERVER_URL }}
+        run: |
+          if ([string]::IsNullOrWhiteSpace($env:RIN_SERVER_URL)) {
+            Write-Host "::warning::RIN_SERVER_URL is not set. Building with an unconfigured server URL — users will see the desktop setup/recovery screen to enter the published HTTPS URL."
+            node scripts/write-desktop-config.mjs
+          } else {
+            node scripts/write-desktop-config.mjs --verify
+          }
 
       - name: Generate Windows multi-resolution icon from existing RIN icon
         run: node scripts/build-win-ico.mjs
