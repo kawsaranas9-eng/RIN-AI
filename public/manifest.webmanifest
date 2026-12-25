@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "RIN — Personal AI Assistant",
+  "short_name": "RIN AI",
+  "description": "Multilingual personal AI assistant with real-time voice, persistent semantic memory, grounded web research, and Over-The-Air updates.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090D12",
+  "theme_color": "#090D12",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

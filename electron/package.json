@@ -1,0 +1,21 @@
+{
+  "name": "rin-ai-desktop",
+  "productName": "RIN AI",
+  "version": "1.0.0",
+  "description": "Standalone Windows Desktop Application for RIN AI assistant",
+  "author": "RIN AI",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win nsis --x64 --config electron-builder.yml",
+    "pack:win": "electron-builder --dir --win --x64 --config electron-builder.yml"
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9"
+  },
+  "devDependencies": {
+    "electron": "^35.1.5",
+    "electron-builder": "^26.0.12"
+  }
+}

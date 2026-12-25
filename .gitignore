@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.rin-keys/
+updates/releases/
+release/
+electron/node_modules/
+

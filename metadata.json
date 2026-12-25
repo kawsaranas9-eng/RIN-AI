@@ -1,0 +1,6 @@
+{
+  "name": "RIN",
+  "description": "Multilingual personal AI assistant with real-time voice, persistent semantic memory, grounded web research, and secure desktop agent control.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

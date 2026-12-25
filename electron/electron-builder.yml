@@ -1,0 +1,55 @@
+appId: com.rin.ai.desktop
+productName: RIN AI
+copyright: Copyright © 2026 RIN AI
+artifactName: RIN-AI-Setup.exe
+
+directories:
+  output: ../release
+  buildResources: build
+
+files:
+  - main.cjs
+  - preload.cjs
+  - splash.html
+  - offline.html
+  - package.json
+  - build/icon.ico
+  - build/icon.png
+  - "!**/*.map"
+  - "!**/.env*"
+  - "!**/.rin-keys/**"
+
+asar: true
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  publisherName: RIN AI
+  requestedExecutionLevel: asInvoker
+  artifactName: RIN-AI-Setup.exe
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  allowElevation: true
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+  shortcutName: RIN AI
+  uninstallDisplayName: RIN AI
+  deleteAppDataOnUninstall: false
+  runAfterFinish: true
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+  differentialPackage: true
+  warningsAsErrors: false
+
+# Optional publish provider for native Windows desktop shell auto-updates (electron-updater).
+# Set GH_TOKEN / release URL when publishing signed Windows installer releases.
+publish:
+  provider: generic
+  url: https://ais-pre-vr6xcewiixsm5osq33gmtk-401499819982.asia-southeast1.run.app/downloads

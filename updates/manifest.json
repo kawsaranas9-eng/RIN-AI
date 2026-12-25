@@ -1,0 +1,85 @@
+{
+  "updatedAt": "2026-12-25T08:20:03.183Z",
+  "latest": {
+    "version": "1.0.0",
+    "channel": "stable",
+    "releasedAt": "2026-12-25T08:20:03.183Z",
+    "summary": "Initial signed RIN v1.0.0 stable release with live voice, memory, vision, and OTA update support.",
+    "features": [
+      "Signed Over-The-Air update verification (Ed25519 + SHA-256)",
+      "Installable PWA with offline shell caching",
+      "Streaming voice TTS and knee-up transparent animation stage"
+    ],
+    "fixes": [
+      "Stable baseline release preserved for rollback safety"
+    ],
+    "minSupportedVersion": "1.0.0",
+    "isCritical": false,
+    "isRollback": false,
+    "bundleSha256": "3019401ed5d481ae27553e6bcdf0796580b678c272aa54b89924e3030cdad37a",
+    "bundleSize": 1244563,
+    "files": [
+      {
+        "path": "/apple-touch-icon.png",
+        "sha256": "62bc37a9d67f91bf572dca3980ede1cf31b4fc95babc02befd52d797064e6299",
+        "size": 27400
+      },
+      {
+        "path": "/assets/index-BH7GrezF.js",
+        "sha256": "d3d94a7043191022ea49bbe63e943383685e44f8ebbbd334e4cf1f2c47cbb70b",
+        "size": 1019625
+      },
+      {
+        "path": "/assets/index-CWTR5uAG.css",
+        "sha256": "377acfc07c07cff6a7b75ebc8ade50b81666cac8a8a3d6eb19a94b0a3f160fd6",
+        "size": 67215
+      },
+      {
+        "path": "/favicon.ico",
+        "sha256": "19c9c653e454fe8ef93396b595c96b44a1b0dc02b20cdd631cb10c2229bbd3ba",
+        "size": 401467
+      },
+      {
+        "path": "/icon.svg",
+        "sha256": "175390887c3fe810e65182faf376e6242476f230cb50489553b833137204e4d0",
+        "size": 1010
+      },
+      {
+        "path": "/index.html",
+        "sha256": "921668465f0928309d908d7f224c476d82e89dbbd10788488d122f95684c6a3f",
+        "size": 2047
+      },
+      {
+        "path": "/manifest.webmanifest",
+        "sha256": "32bacb722bb38826bf5f65ae8a7e9b5ae71c29c772bc15b4614ad1876db53809",
+        "size": 784
+      },
+      {
+        "path": "/pwa-192x192.png",
+        "sha256": "2489bf81d534c59ead5cdcdbea6c863e78eb627cd19ac445fd91357f347efe4d",
+        "size": 37366
+      },
+      {
+        "path": "/pwa-512x512.png",
+        "sha256": "dbe02a0453c8c4292cc0ae4de032b7139f93af61b4ee0ec527690b7ce1d1c833",
+        "size": 171258
+      },
+      {
+        "path": "/pwa-maskable-512x512.png",
+        "sha256": "be098beb7e15b1f90710270e8caba2db2c4913a90f2e3093c92ba77e7517ff47",
+        "size": 142921
+      },
+      {
+        "path": "/sw.js",
+        "sha256": "ed058b2cd97521527f9573cd92ff4b4f02e4e458b00db9dbcaac6a6095501242",
+        "size": 4216
+      }
+    ],
+    "status": "stable",
+    "isActive": true,
+    "signature": "UScbmnHbxZ/J+uKkyL0jnOX2pGbvJ1pjX/GZOs1KyG+YnPPctn88DPARAJGqmxBit0dFQIimrZMTrxYN6mBDCQ==",
+    "publicKeySpki": "MCowBQYDK2VwAyEAFo938evFo4E9at66duRQQnSESS0g9s9BbfBRA2Yz0Og=",
+    "keyFingerprint": "1FEC863FECA0EDC8",
+    "bundleUrl": "/api/updates/packages/1.0.0/bundle"
+  }
+}
