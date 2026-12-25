@@ -27,7 +27,8 @@ win:
       arch:
         - x64
   icon: build/icon.ico
-  publisherName: RIN AI
+  signtoolOptions:
+    publisherName: RIN AI
   requestedExecutionLevel: asInvoker
   artifactName: RIN-AI-Setup.exe
 
